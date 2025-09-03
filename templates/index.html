@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Jogador Osu!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="profile-container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <div class="profile-avatar-wrapper">
+                    <img src="static\nao-grita.png" alt="Avatar do Jogador" class="profile-avatar">
+                </div>
+                <div class="profile-info">
+                    <h2 class="profile-name">BrunCai</h2>
+                    <p class="profile-rank">Rank Global: #1</p>
+                    <p class="profile-pp">PP: 30,820</p>
+                </div>
+            </div>
+            <div class="profile-stats">
+                <div class="stat-item">
+                    <span class="stat-value">99.50%</span>
+                    <span class="stat-label">Precisão</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">#1</span>
+                    <span class="stat-label">Rank Brasil</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">50,000</span>
+                    <span class="stat-label">Plays</span>
+                </div>
+            </div>
+            <div class="profile-links">
+                <a href="#" class="profile-link-btn" target="_blank">Ver Perfil Completo</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
